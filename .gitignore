@@ -1,0 +1,19 @@
+# Claude Code
+.claude/
+
+# Sensitive data
+keys.txt
+proxies.txt
+
+# General patterns for secrets
+*.key
+*.pem
+*.env
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
